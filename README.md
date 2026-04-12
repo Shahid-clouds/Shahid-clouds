@@ -1,8 +1,9 @@
 # Hi, I'm Shahid Siraj S 👋
 
-**Data Science & Analytics | Python | Machine Learning**
+**Data Science & Analytics | Python | SQL | Machine Learning**
 
-Physics postgraduate transitioning into data science — building end-to-end ML projects, deploying live web apps, and continuously learning.
+Physics graduate with hands-on data science experience — 3 deployed ML web apps, 
+4 certifications, currently enrolled in B.S. Data Science at IIT Madras.
 
 ---
 
@@ -10,10 +11,10 @@ Physics postgraduate transitioning into data science — building end-to-end ML 
 
 - 🎓 M.Sc. Physics (CGPA 8.5) — The New College, Chennai
 - 📚 Currently enrolled in **B.S. Data Science** at IIT Madras
-- 💼 Completed internships with **IBM SkillsBuild / AICTE** and **Tamizhan Skills (AICTE RISE)**
+- 💼 Internships with **IBM SkillsBuild / AICTE** and **Tamizhan Skills (AICTE RISE)**
 - 🏅 Certified by **Credo Systemz** (Data Science with GenAI, 6 months) and **ISRO-IIRS**
-- 📍 Based in Cuddalore, Tamil Nadu
-- 🔍 Actively seeking **Junior Data Scientist / Data Analyst / ML Engineer** roles
+- 📍 Cuddalore, Tamil Nadu, India
+- 🔍 Seeking roles in Data Science, Data Analytics, Business Analysis, or Python Development
 
 ---
 
@@ -38,7 +39,6 @@ Physics postgraduate transitioning into data science — building end-to-end ML 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=google-colab&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat&logo=anaconda&logoColor=white)
 
 ---
 
@@ -93,4 +93,4 @@ Physics postgraduate transitioning into data science — building end-to-end ML 
 
 ---
 
-*Open to junior data science, data analyst, and ML engineer roles in India.*
+*Seeking roles in Data Science, Data Analytics, Business Analysis, or Python Development.*
