@@ -29,6 +29,7 @@
 
 ---
 
+
 ## 💼 Professional Skills — Data Analytics & Business Intelligence
 
 **Business Intelligence & Reporting**
@@ -40,7 +41,11 @@
 
 **Power BI — Core Concepts**
 
-`Data Modelling` · `Star Schema` · `DAX Measures` · `Calculated Columns` · `Row Context` · `Filter Context` · `CALCULATE` · `Time Intelligence` · `Power Query (M)` · `Query Folding` · `Relationships` · `RLS` · `Drill-through` · `Bookmarks`
+`Data Modelling` · `Star Schema` · `DAX Measures` · `Calculated Columns` · `Row Context` · `Filter Context` · `CALCULATE` · `Time Intelligence` · `Power Query (Data Cleaning & Transformation)` · `Query Folding` · `Relationships` · `RLS` · `Drill-through` · `Bookmarks`
+
+**Excel — Data Analysis & Reporting**
+
+`Excel Tables` · `Data Cleaning` · `Sorting & Filtering` · `Basic Formulas` · `XLOOKUP` · `VLOOKUP` · `INDEX & MATCH` · `IF` · `IFS` · `AND` · `OR` · `IFERROR` · `SUMIFS` · `COUNTIFS` · `AVERAGEIFS` · `Text Functions` · `Date & Time Functions` · `ROUND` · `ROUNDUP` · `ROUNDDOWN` · `SUBTOTAL` · `UNIQUE` · `FILTER` · `SORT` · `SORTBY` · `Conditional Formatting` · `Data Validation` · `PivotTables` · `PivotCharts` · `Charts & Reporting`
 
 **Programming & Data Analysis**
 
@@ -54,6 +59,10 @@
 
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+`SELECT` · `WHERE` · `DISTINCT` · `ORDER BY` · `GROUP BY` · `HAVING` · `LIMIT` · `Aggregate Functions` · `Filtering Operators` · `CASE WHEN` · `Conditional Aggregation` · `INNER JOIN` · `LEFT JOIN` · `RIGHT JOIN` · `FULL OUTER JOIN` · `SELF JOIN` · `Subqueries` · `Correlated Subqueries` · `CTEs` · `Window Functions` · `ROW_NUMBER` · `RANK` · `DENSE_RANK` · `LAG` · `LEAD` · `UNION` · `UNION ALL` · `INTERSECT` · `EXCEPT` · `Date & String Functions` · `COALESCE` · `NULL Handling` · `Type Casting` · `Duplicate Detection` · `Data Validation`
+
+---
 
 ## 🛠️ Additional Technical Skills — Personal Development
 
