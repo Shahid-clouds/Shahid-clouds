@@ -31,28 +31,64 @@
 
 ## 💼 Professional Skills — Data Analytics & Business Intelligence
 
-| Area | Skills, Tools & Concepts |
-|---|---|
-| **Power BI & Reporting** | Power BI Desktop, Power BI Service, Interactive Dashboards, Data Visualisation, KPI Reporting, Drill-through, Drill-down, Bookmarks, Tooltips, Report Navigation, Workspace Management, App Publishing, Scheduled Refresh, Row-Level Security (RLS) |
-| **DAX & Data Modelling** | DAX Measures, Calculated Columns, Calculated Tables, Row Context, Filter Context, Context Transition, `CALCULATE`, Iterator Functions, Variables, Time Intelligence, Date Tables, Star Schema, Fact & Dimension Tables, Relationships, Cardinality, Cross-filter Direction, Semantic Models |
-| **Python for Data Analytics** | Python, Pandas, NumPy, Data Cleaning, Data Manipulation, Exploratory Data Analysis (EDA), Data Validation, Data Aggregation, CSV & Excel Processing, Basic Automation, Matplotlib, Seaborn |
-| **SQL & Databases** | PostgreSQL, Complex SQL Queries, Joins, Aggregations, `CASE WHEN`, Subqueries, CTEs, Window Functions, Conditional Aggregation, Set Operations, Views, Date & String Functions, NULL Handling, Data Validation, Data Reconciliation, pgAdmin |
-| **Power Query & ETL** | Power Query Editor, Data Extraction, Data Cleaning, Data Transformation, Merge & Append Queries, Pivot & Unpivot, Group By, Conditional Columns, Parameters, Data Profiling, M Language, Query Folding, ETL Workflows |
-| **Microsoft Excel** | Data Cleaning & Formatting, Excel Tables, PivotTables, PivotCharts, XLOOKUP, VLOOKUP, INDEX & MATCH, Logical Functions, Conditional Aggregation, Text & Date Functions, Dynamic Arrays, UNIQUE, FILTER, Conditional Formatting, Data Validation, Charts & Reporting |
-| **Data Analysis & Business Intelligence** | Trend Analysis, Variance Analysis, Comparative Analysis, Descriptive Statistics, KPI Definition & Tracking, Business Performance Analysis, Root-cause Analysis, Insight Communication, Report Validation |
-| **Performance & Delivery** | Performance Analyzer, Query Diagnostics, Data Model Optimisation, Visual Performance, Refresh Monitoring, Workspace Roles, Sharing & Permissions, Import Mode, DirectQuery Concepts, Deployment & Publishing |
+**Business Intelligence & Reporting**
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-E8B931?style=for-the-badge&logoColor=black)
+![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+**Programming & Data Analysis**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
+
+**SQL & Databases**
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ---
 
 ## 🛠️ Additional Technical Skills — Personal Development
 
-| Area | Skills and Tools |
-|---|---|
-| **Python & Data Science** | Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Joblib, Regex, Exploratory Data Analysis (EDA), Feature Engineering, Regression, Decision Trees, Random Forest, Gradient Boosting |
-| **Generative AI & NLP** | Retrieval-Augmented Generation (RAG), Large Language Models (LLMs), Ollama, Phi-3 Mini, Prompt Engineering, Text Embeddings, Semantic Search, OCR, Tesseract, Sentence Transformers |
-| **AWS & Cloud Services** | EC2, Lambda, S3, EventBridge, IAM, AWS Budgets, Cost Anomaly Detection |
-| **Cloud & Systems** | Virtual Machine Provisioning, SSH, WinSCP, Linux Command Line, Shell Commands, Python Virtual Environments |
-| **Development Environment & Tools** | PostgreSQL, pgAdmin, VS Code, Git, GitHub, Jupyter Notebook, Google Colab, Streamlit, REST API Integration, JSON, PowerShell |
+**Machine Learning & Data Science**
+
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Joblib](https://img.shields.io/badge/Joblib-333333?style=for-the-badge&logo=python&logoColor=white)
+
+**Generative AI & NLP**
+
+![Ollama](https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Sentence%20Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Phi-3 Mini](https://img.shields.io/badge/Phi--3%20Mini-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white)
+![Tesseract OCR](https://img.shields.io/badge/Tesseract%20OCR-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-7057A3?style=for-the-badge&logoColor=white)
+
+**AWS & Cloud Services**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
+![AWS Lambda](https://img.shields.io/badge/Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
+![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![Amazon EC2](https://img.shields.io/badge/Amazon%20EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
+![EventBridge](https://img.shields.io/badge/EventBridge-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![IAM](https://img.shields.io/badge/IAM-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+
+**Development Environment & Tools**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
 ---
 
