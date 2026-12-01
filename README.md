@@ -38,6 +38,10 @@
 ![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
+**Power BI — Core Concepts**
+
+`Data Modelling` · `Star Schema` · `DAX Measures` · `Calculated Columns` · `Row Context` · `Filter Context` · `CALCULATE` · `Time Intelligence` · `Power Query (M)` · `Query Folding` · `Relationships` · `RLS` · `Drill-through` · `Bookmarks`
+
 **Programming & Data Analysis**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -51,8 +55,6 @@
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
----
-
 ## 🛠️ Additional Technical Skills — Personal Development
 
 **Machine Learning & Data Science**
@@ -60,13 +62,17 @@
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Joblib](https://img.shields.io/badge/Joblib-333333?style=for-the-badge&logo=python&logoColor=white)
 
+`Linear Regression` · `Logistic Regression` · `Decision Tree` · `Random Forest` · `Gradient Boosting` · `KNN` · `SVM` · `Exploratory Data Analysis` · `Feature Engineering`
+
 **Generative AI & NLP**
 
 ![Ollama](https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Sentence%20Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![Phi-3 Mini](https://img.shields.io/badge/Phi--3%20Mini-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white)
-![Tesseract OCR](https://img.shields.io/badge/Tesseract%20OCR-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-7057A3?style=for-the-badge&logoColor=white)
+![Tesseract OCR](https://img.shields.io/badge/Tesseract%20OCR-4285F4?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-7057A3?style=for-the-badge)
+
+`Sentence Transformers` · `Text Embeddings` · `Semantic Search` · `Prompt Engineering` · `OCR` · `Cosine Similarity` · `Conversation Memory`
 
 **AWS & Cloud Services**
 
@@ -79,7 +85,6 @@
 
 **Development Environment & Tools**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -90,7 +95,7 @@
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
----
+`REST API Integration` · `Boto3` · `Regex` · `Python Virtual Environments` · `SSH` · `WinSCP`
 
 ## 🚀 Personal Projects
 
@@ -221,9 +226,9 @@ Completed AI and machine learning training and an Employee Salary Prediction cap
 
 | Certification | Issuer | Credential |
 |---|---|---|
-| **Data Science with GenAI** | Credo Systemz · Jun–Dec 2025 | [View Certificate](https://drive.google.com/file/d/1TTQ2poS9Kcc59c2vWnXV7EgQ1FAYjj3U/view) |
-| **AI & ML using Python** | IITM Pravartak Technologies Foundation · Aug 2025 | [View Certificate](https://drive.google.com/file/d/12b5vt1g51g7S0cYVCsHcDar_1z00Mu2z/view) |
-| **Remote Sensing Data Analytics for Crop Production Forecasting** | ISRO-IIRS · Jun 2025 | [View Certificate](https://drive.google.com/file/d/1L3YccnmP9vMBCe3c74qbLJLHzhNUk45Z/view) |
+| 🧠 **Data Science with GenAI** | Credo Systemz · Jun–Dec 2025 | [View Certificate](https://drive.google.com/file/d/1TTQ2poS9Kcc59c2vWnXV7EgQ1FAYjj3U/view) |
+| 🤖 **AI & ML using Python** | IITM Pravartak Technologies Foundation · Aug 2025 | [View Certificate](https://drive.google.com/file/d/12b5vt1g51g7S0cYVCsHcDar_1z00Mu2z/view) |
+| 🛰️ **Remote Sensing Data Analytics for Crop Production Forecasting** | ISRO-IIRS · Jun 2025 | [View Certificate](https://drive.google.com/file/d/1L3YccnmP9vMBCe3c74qbLJLHzhNUk45Z/view) |
 
 ---
 
